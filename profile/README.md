@@ -1,4 +1,4 @@
-<div style="align-items: center">
+
 
 <img src="https://www.psst.boo/AppIconCircle.svg" alt="Psst Notes App Logo" align="right" width="280"/>
 
